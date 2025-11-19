@@ -7,7 +7,7 @@ spec:
     - image: bugtwent/kuard-amd-64:blue
       name: kuard
       resources:
-      #these are the mininum resources
+      #these are the minimum resources
         requests:
           memory: "64Mi"
           cpu: "250m"
